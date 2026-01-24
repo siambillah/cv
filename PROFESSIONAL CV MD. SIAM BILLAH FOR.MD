@@ -5,7 +5,7 @@ Name	Md. Siam Billah Forkan
 Phone	+8801722668241
 Email	siambillahf@gmail.com
 LinkedIn	linkedin.com/in/siambillah
-
+---
 Export to Sheets
 PROFESSIONAL SUMMARY (Adaptable IT Focus)
 Highly versatile and results-focused professional skilled in managing both digital presence and essential IT support. Core competencies include Web Design (HTML, CSS, JavaScript, Bootstrap, WordPress), Graphic Design, and effective Social Media Management. Experienced in critical administrative tasks, including data management for institutional servers, large-scale client registration systems, and providing hands-on support for computer hardware, printers, and photocopiers. Seeking a challenging role in the Information Technology domain where technical proficiency, administrative experience, and project management skills can ensure a seamless digital and operational workflow.
@@ -94,5 +94,6 @@ PERSONAL HOBBIES & INTERESTS
 Technology & Trends: Keeping up-to-date with new web design technologies, social media strategies, and emerging IT support solutions.
 
 Digital Content Creation: Practicing graphic design and multimedia editing, translating creative ideas into visual content.
+
 
 Reading: Enjoying non-fiction, particularly books related to history, culture, and technology innovation.
