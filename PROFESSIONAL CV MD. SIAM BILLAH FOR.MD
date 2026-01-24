@@ -1,32 +1,32 @@
-PROFESSIONAL CV: MD. SIAM BILLAH FORKAN
-CONTACT INFORMATION
-Detail	Information
-Name	Md. Siam Billah Forkan
-Phone	+8801722668241
-Email	siambillahf@gmail.com
-LinkedIn	linkedin.com/in/siambillah
----
-Export to Sheets
-PROFESSIONAL SUMMARY (Adaptable IT Focus)
-Highly versatile and results-focused professional skilled in managing both digital presence and essential IT support. Core competencies include Web Design (HTML, CSS, JavaScript, Bootstrap, WordPress), Graphic Design, and effective Social Media Management. Experienced in critical administrative tasks, including data management for institutional servers, large-scale client registration systems, and providing hands-on support for computer hardware, printers, and photocopiers. Seeking a challenging role in the Information Technology domain where technical proficiency, administrative experience, and project management skills can ensure a seamless digital and operational workflow.
+PROFESSIONAL CV: MD. SIAM BILLAH FORKAN 
+CONTACT INFORMATION 
+Detail	Information 
+Name	Md. Siam Billah Forkan 
+Phone	+8801722668241 
+Email	siambillahf@gmail.com 
+LinkedIn	linkedin.com/in/siambillah 
 
-WORK EXPERIENCE
-1. Computer Instructor
-| | |
-| :--- | :--- |
-| Company | Bahattin Yaldiz Yatimkhana Computer Lab |
-| Location | Lalmonirhat, Bangladesh |
-| Dates | July 2023 – June 2024 |
+Export to Sheets 
+PROFESSIONAL SUMMARY (Adaptable IT Focus) 
+Highly versatile and results-focused professional skilled in managing both digital presence and essential IT support. Core competencies include Web Design (HTML, CSS, JavaScript, Bootstrap, WordPress), Graphic Design, and effective Social Media Management. Experienced in critical administrative tasks, including data management for institutional servers, large-scale client registration systems, and providing hands-on support for computer hardware, printers, and photocopiers. Seeking a challenging role in the Information Technology domain where technical proficiency, administrative experience, and project management skills can ensure a seamless digital and operational workflow. 
 
-Technical Training & Leadership: Developed and delivered comprehensive basic computer literacy training to over 60 students in a laboratory setting.
+WORK EXPERIENCE 
+1. Computer Instructor 
+| | | 
+| :--- | :--- | 
+| Company | Bahattin Yaldiz Yatimkhana Computer Lab | 
+| Location | Lalmonirhat, Bangladesh | 
+| Dates | July 2023 – June 2024 | 
 
-Curriculum Development: Instructed students in essential business software, including MS Word, MS Excel, and MS PowerPoint, along with fundamental concepts of Graphic Design.
+Technical Training & Leadership: Developed and delivered comprehensive basic computer literacy training to over 60 students in a laboratory setting. 
 
-Organizational Management: Managed and organized students into different instructional batches to maximize learning efficiency and ensure individualized attention.
+Curriculum Development: Instructed students in essential business software, including MS Word, MS Excel, and MS PowerPoint, along with fundamental concepts of Graphic Design. 
 
-2. Freelance IT & Digital Specialist
-| | |
-| :--- | :--- |
+Organizational Management: Managed and organized students into different instructional batches to maximize learning efficiency and ensure individualized attention. 
+
+2. Freelance IT & Digital Specialist 
+| | | 
+| :--- | :--- | 
 | Platform | Fiverr & Private Clients |
 | Dates | November 2021 – Present |
 
@@ -97,3 +97,4 @@ Digital Content Creation: Practicing graphic design and multimedia editing, tran
 
 
 Reading: Enjoying non-fiction, particularly books related to history, culture, and technology innovation.
+
